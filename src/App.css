@@ -1,0 +1,391 @@
+
+.app {
+  max-width: 1600px;
+  margin: auto;
+  padding: 0 5%;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 25px 0;
+  border-bottom: 1px solid #ffffff12;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 900;
+  color: #fff;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.logo span {
+  color: #38bdf8;
+}
+
+.header nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.header nav a {
+  text-decoration: none;
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.header nav a:hover {
+  color: #38bdf8;
+}
+
+.xp,
+.account-button {
+  padding: 12px 17px;
+  background: #fbbf2410;
+  border: 1px solid #fbbf2435;
+  border-radius: 12px;
+  color: #fbbf24;
+  font-weight: 700;
+}
+
+.account-button {
+  cursor: pointer;
+  color: #38bdf8;
+  background: #38bdf810;
+  border-color: #38bdf840;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  gap: 40px;
+  padding: 85px 0;
+}
+
+.tag {
+  display: inline-block;
+  color: #38bdf8;
+  border: 1px solid #38bdf840;
+  background: #38bdf810;
+  border-radius: 30px;
+  padding: 9px 16px;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 5vw, 76px);
+  line-height: 1.12;
+  margin: 25px 0;
+}
+
+.hero h1 span {
+  color: #38bdf8;
+}
+
+.hero p {
+  color: #94a3b8;
+  font-size: 18px;
+  line-height: 1.8;
+  max-width: 650px;
+}
+
+.primary-button {
+  padding: 18px 28px;
+  border: 0;
+  border-radius: 12px;
+  background: linear-gradient(120deg, #2563eb, #06b6d4);
+  color: white;
+  font-size: 17px;
+  font-weight: 800;
+  cursor: pointer;
+  margin-top: 25px;
+}
+
+.science {
+  position: relative;
+  min-height: 350px;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle, #1d4ed830, transparent 70%);
+}
+
+.atom {
+  font-size: 190px;
+  color: #38bdf8;
+  text-shadow: 0 0 45px #38bdf880;
+  animation: eq-spin 35s linear infinite;
+}
+
+@keyframes eq-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.formula {
+  position: absolute;
+  padding: 12px 18px;
+  border: 1px solid #38bdf840;
+  border-radius: 12px;
+  background: #101b2c;
+  color: #38bdf8;
+  font-family: Consolas, monospace;
+}
+
+.formula-one { top: 15%; left: 8%; }
+.formula-two { top: 15%; right: 5%; }
+.formula-three { bottom: 15%; left: 5%; }
+.formula-four { bottom: 12%; right: 0; }
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  padding: 25px;
+  background: #101b2c;
+  border: 1px solid #334155;
+  border-radius: 20px;
+}
+
+.stats > div {
+  text-align: center;
+  padding: 15px;
+}
+
+.stats strong {
+  display: block;
+  color: #38bdf8;
+  font-size: 35px;
+}
+
+.stats span {
+  display: block;
+  color: #94a3b8;
+  margin-top: 8px;
+}
+
+.subjects {
+  padding: 75px 0;
+  scroll-margin-top: 20px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-title h2,
+.methodology h2 {
+  font-size: clamp(28px, 4vw, 42px);
+}
+
+.section-title p,
+.methodology > p {
+  color: #94a3b8;
+  margin-top: 12px;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin: 30px 0;
+}
+
+.filters button {
+  padding: 12px 22px;
+  background: #101b2c;
+  border: 1px solid #334155;
+  border-radius: 30px;
+  color: #94a3b8;
+  cursor: pointer;
+}
+
+.filters button.active {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: white;
+}
+
+.subject-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.subject-card {
+  --accent: #38bdf8;
+  min-width: 0;
+  padding: 25px;
+  background: #101b2c;
+  border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+  border-radius: 22px;
+}
+
+.subject-card.math { --accent: #a78bfa; }
+.subject-card.informatics { --accent: #4ade80; }
+.subject-card.physics { --accent: #fbbf24; }
+
+.subject-icon {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.subject-card h3 {
+  color: var(--accent);
+  font-size: 26px;
+}
+
+.subject-card p {
+  color: #94a3b8;
+  line-height: 1.6;
+  margin: 15px 0;
+}
+
+.game-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 25px 0;
+}
+
+.game-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+  gap: 10px;
+  padding: 15px;
+  background: #08111f;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  color: #e2e8f0;
+  font-size: 14px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.game-item:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.game-count {
+  color: var(--accent);
+  font-weight: 800;
+}
+
+.methodology {
+  text-align: center;
+  padding: 30px 0 80px;
+}
+
+.method-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.method-card {
+  padding: 25px 12px;
+  background: #101b2c;
+  border: 1px solid #334155;
+  border-radius: 15px;
+}
+
+.method-card span {
+  font-size: 35px;
+}
+
+.method-card h3 {
+  margin: 15px 0;
+  font-size: 16px;
+}
+
+.method-card p {
+  font-size: 13px;
+  color: #94a3b8;
+  line-height: 1.6;
+}
+
+.app footer {
+  text-align: center;
+  padding: 35px 0;
+  border-top: 1px solid #334155;
+  color: #94a3b8;
+}
+
+.app footer strong {
+  color: #38bdf8;
+  font-size: 23px;
+}
+
+.app footer p {
+  margin-top: 12px;
+}
+
+@media (max-width: 1100px) {
+  .header {
+    flex-wrap: wrap;
+  }
+
+  .subject-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .method-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 750px) {
+  .hero,
+  .subject-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 45px 0;
+  }
+
+  .science {
+    min-height: 280px;
+  }
+
+  .atom {
+    font-size: 140px;
+  }
+
+  .stats,
+  .method-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .header nav {
+    gap: 12px;
+  }
+
+  .stats {
+    padding: 10px;
+  }
+
+  .formula {
+    font-size: 12px;
+    padding: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .atom {
+    animation: none;
+  }
+}

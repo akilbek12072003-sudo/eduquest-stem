@@ -1,0 +1,657 @@
+
+.logic-page {
+  max-width: 1450px;
+  margin: auto;
+  padding: 35px 5% 70px;
+  color: #f1f5f9;
+}
+
+.logic-page * {
+  box-sizing: border-box;
+}
+
+.logic-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.logic-secondary {
+  padding: 13px 20px;
+  background: #10251f;
+  color: #86efac;
+  border: 1px solid #245443;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.logic-secondary:hover:not(:disabled) {
+  background: #14532d;
+  border-color: #34d399;
+}
+
+.logic-xp {
+  padding: 12px 20px;
+  color: #fbbf24;
+  background: #fbbf2415;
+  border: 1px solid #fbbf2440;
+  border-radius: 10px;
+  font-weight: 800;
+}
+
+.logic-heading {
+  margin: 35px 0;
+}
+
+.logic-heading > span {
+  color: #34d399;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.logic-heading h1 {
+  font-size: clamp(32px, 5vw, 55px);
+  color: #34d399;
+  margin: 15px 0 5px;
+  text-shadow: 0 0 25px #34d39940;
+}
+
+.logic-heading p,
+.logic-panel p {
+  color: #94a3b8;
+  line-height: 1.7;
+}
+
+.logic-panel {
+  background: #0e1c22;
+  border: 1px solid #234138;
+  border-radius: 18px;
+  padding: 25px;
+  min-width: 0;
+}
+
+.logic-panel h2 {
+  font-size: 23px;
+  margin-top: 0;
+}
+
+.logic-theory {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.logic-theory > div {
+  background: #071310;
+  border: 1px solid #234138;
+  border-radius: 12px;
+  padding: 25px;
+  text-align: center;
+}
+
+.logic-theory strong {
+  font-size: clamp(25px, 4vw, 40px);
+  color: #34d399;
+  font-family: Consolas, monospace;
+}
+
+.logic-theory p {
+  font-size: 14px;
+}
+
+.logic-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 30px 0;
+}
+
+.logic-tabs button {
+  padding: 15px 25px;
+  background: #0e1c22;
+  border: 1px solid #234138;
+  border-radius: 12px;
+  color: #94a3b8;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.logic-tabs button.active {
+  background: #15803d;
+  border-color: #4ade80;
+  color: white;
+  box-shadow: 0 0 25px #22c55e25;
+}
+
+.logic-gates,
+.logic-missions {
+  margin-bottom: 25px;
+}
+
+.logic-gate-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
+}
+
+.logic-gate-grid button {
+  padding: 20px 8px;
+  background: #071310;
+  border: 1px solid #234138;
+  border-radius: 12px;
+  color: #94a3b8;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.logic-gate-grid button:hover {
+  border-color: #34d399;
+  transform: translateY(-3px);
+}
+
+.logic-gate-grid button.active {
+  background: #14532d60;
+  border-color: #34d399;
+  box-shadow: 0 0 20px #34d39920;
+}
+
+.logic-gate-grid strong {
+  display: block;
+  color: #34d399;
+  font-size: 27px;
+  font-family: Consolas, monospace;
+}
+
+.logic-gate-grid span {
+  display: block;
+  margin: 10px 0;
+  font-size: 13px;
+  color: #e2e8f0;
+}
+
+.logic-gate-grid small {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.logic-workspace {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 25px;
+  align-items: start;
+}
+
+.logic-lab {
+  background: #071310;
+  border-color: #34d39950;
+}
+
+.logic-system {
+  padding: 13px;
+  background: #10251f;
+  border: 1px solid #234138;
+  border-radius: 8px;
+  color: #34d399;
+  font-size: 12px;
+  font-family: Consolas, monospace;
+  margin-bottom: 20px;
+}
+
+.logic-circuit {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #234138;
+  border-radius: 15px;
+  font-family: Consolas, monospace;
+}
+
+.logic-switches {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.logic-switch {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: #0e1c22;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 18px;
+  color: #94a3b8;
+  cursor: pointer;
+}
+
+.logic-switch.on {
+  border-color: #34d399;
+  background: #14532d35;
+  color: #86efac;
+}
+
+.logic-switch strong {
+  font-size: 25px;
+  font-family: Consolas, monospace;
+}
+
+.logic-toggle {
+  width: 48px;
+  height: 26px;
+  background: #334155;
+  border-radius: 20px;
+  padding: 3px;
+  flex-shrink: 0;
+}
+
+.logic-toggle > div {
+  width: 20px;
+  height: 20px;
+  background: #94a3b8;
+  border-radius: 50%;
+  transition: transform 0.2s;
+}
+
+.logic-switch.on .logic-toggle {
+  background: #15803d;
+}
+
+.logic-switch.on .logic-toggle > div {
+  transform: translateX(22px);
+  background: #dcfce7;
+}
+
+.logic-output {
+  padding: 25px;
+  margin-top: 25px;
+  background: #0e1c22;
+  border: 1px solid #234138;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.logic-output > span {
+  color: #94a3b8;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.logic-output strong {
+  display: block;
+  color: #64748b;
+  font-size: 40px;
+  margin: 15px 0;
+  font-family: Consolas, monospace;
+}
+
+.logic-output strong.lit {
+  color: #fde047;
+  text-shadow: 0 0 25px #fbbf2460;
+}
+
+.logic-output p {
+  margin-bottom: 0;
+}
+
+.logic-formula {
+  padding: 25px;
+  text-align: center;
+  background: #071310;
+  border: 1px solid #34d39940;
+  border-radius: 12px;
+}
+
+.logic-formula span {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.logic-formula strong {
+  display: block;
+  color: #34d399;
+  font-size: 45px;
+  font-family: Consolas, monospace;
+  margin: 12px 0;
+}
+
+.logic-formula p {
+  color: #86efac;
+  font-size: 23px;
+  font-family: Consolas, monospace;
+  margin-bottom: 0;
+}
+
+.logic-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  font-family: Consolas, monospace;
+  margin-top: 20px;
+}
+
+.logic-table th {
+  padding: 15px;
+  background: #071310;
+  color: #94a3b8;
+  border-bottom: 1px solid #234138;
+}
+
+.logic-table td {
+  padding: 18px;
+  color: #e2e8f0;
+  border-bottom: 1px solid #234138;
+  font-size: 22px;
+}
+
+.logic-table tr.active {
+  background: #14532d60;
+}
+
+.logic-table tr.active td {
+  color: #86efac;
+  font-weight: 800;
+}
+
+.logic-table td:last-child {
+  color: #34d399;
+}
+
+.logic-table-note {
+  font-size: 13px;
+}
+
+.logic-mission-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 8px;
+  margin-bottom: 25px;
+}
+
+.logic-mission-grid button {
+  padding: 15px 4px;
+  background: #071310;
+  color: #94a3b8;
+  border: 1px solid #234138;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.logic-mission-grid button.active {
+  background: #15803d;
+  color: white;
+  border-color: #34d399;
+}
+
+.logic-mission-grid button.completed:not(.active) {
+  color: #34d399;
+  border-color: #34d39960;
+}
+
+.logic-task {
+  background: radial-gradient(
+    ellipse at left,
+    #14532d40,
+    #071310 75%
+  );
+  border: 1px solid #34d39940;
+  border-radius: 15px;
+  padding: 25px;
+}
+
+.logic-task > span {
+  color: #34d399;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.logic-task h2 {
+  margin-top: 15px;
+}
+
+.logic-task strong {
+  color: #86efac;
+  font-family: Consolas, monospace;
+  font-size: clamp(20px, 4vw, 32px);
+}
+
+.logic-answer-area {
+  margin-top: 25px;
+}
+
+.logic-answer-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.logic-answer-grid button {
+  padding: 25px;
+  background: #0e1c22;
+  border: 1px solid #234138;
+  border-radius: 12px;
+  color: #86efac;
+  cursor: pointer;
+}
+
+.logic-answer-grid button:hover:not(:disabled) {
+  border-color: #34d399;
+  background: #14532d40;
+}
+
+.logic-answer-grid strong {
+  display: block;
+  font-size: 48px;
+  font-family: Consolas, monospace;
+}
+
+.logic-answer-grid span {
+  display: block;
+  margin-top: 10px;
+  color: #94a3b8;
+}
+
+.logic-answer-grid button.correct {
+  background: #14532d;
+  border-color: #4ade80;
+}
+
+.logic-answer-grid button.wrong {
+  background: #ef444415;
+  border-color: #ef4444;
+  color: #fca5a5;
+}
+
+.logic-hint,
+.logic-feedback,
+.logic-hidden-table {
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 10px;
+  line-height: 1.7;
+}
+
+.logic-hint {
+  background: #fbbf2410;
+  border: 1px solid #fbbf2440;
+  color: #fde68a;
+}
+
+.logic-feedback.correct {
+  background: #22c55e10;
+  border: 1px solid #34d39950;
+  color: #86efac;
+}
+
+.logic-feedback.wrong {
+  background: #ef444410;
+  border: 1px solid #ef444450;
+  color: #fca5a5;
+}
+
+.logic-hidden-table {
+  background: #071310;
+  border: 1px dashed #234138;
+  color: #94a3b8;
+  text-align: center;
+}
+
+.logic-primary {
+  width: 100%;
+  padding: 16px;
+  margin-top: 20px;
+  background: linear-gradient(
+    120deg,
+    #15803d,
+    #059669
+  );
+  border: 1px solid #34d39960;
+  border-radius: 10px;
+  color: white;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.logic-primary:hover {
+  filter: brightness(1.2);
+}
+
+.logic-page button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.logic-answer-grid button.correct:disabled {
+  opacity: 1;
+}
+
+.logic-results {
+  margin-top: 25px;
+}
+
+.logic-result-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.logic-result-grid > div {
+  padding: 20px;
+  background: #071310;
+  border: 1px solid #234138;
+  border-radius: 12px;
+}
+
+.logic-result-grid span {
+  display: block;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.logic-result-grid strong {
+  display: block;
+  color: #34d399;
+  font-size: 32px;
+  margin-top: 15px;
+}
+
+.logic-progress {
+  height: 12px;
+  background: #1e293b;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.logic-progress > div {
+  height: 100%;
+  border-radius: 20px;
+  background: linear-gradient(
+    90deg,
+    #15803d,
+    #4ade80
+  );
+  transition: width 0.3s;
+}
+
+.logic-victory {
+  padding: 35px;
+  margin-top: 25px;
+  text-align: center;
+  background: #34d39908;
+  border: 1px solid #34d39960;
+  border-radius: 15px;
+}
+
+.logic-victory > div {
+  font-size: 85px;
+}
+
+.logic-victory h2 {
+  color: #34d399;
+}
+
+.logic-victory strong {
+  color: #fbbf24;
+  font-size: 30px;
+}
+
+@media (max-width: 1000px) {
+  .logic-workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .logic-gate-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .logic-mission-grid {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .logic-panel {
+    padding: 15px;
+  }
+
+  .logic-theory {
+    grid-template-columns: 1fr;
+  }
+
+  .logic-result-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .logic-gate-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .logic-switch {
+    flex-direction: column;
+    padding: 12px;
+  }
+
+  .logic-tabs button {
+    padding: 12px;
+    font-size: 12px;
+  }
+
+  .logic-topbar {
+    flex-wrap: wrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logic-page * {
+    transition: none;
+  }
+}

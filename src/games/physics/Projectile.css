@@ -1,0 +1,262 @@
+
+.pj-page {
+  max-width: 1450px;
+  margin: auto;
+  padding: 35px 5% 70px;
+  color: #f1f5f9;
+}
+
+.pj-page * {
+  box-sizing: border-box;
+}
+
+.pj-page button {
+  padding: 13px 18px;
+  background: #101b2c;
+  border: 1px solid #fbbf2450;
+  border-radius: 10px;
+  color: #fde68a;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pj-page button:hover:not(:disabled) {
+  border-color: #fbbf24;
+  box-shadow: 0 0 15px #fbbf2420;
+}
+
+.pj-page button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pj-page button.active,
+.pj-page button.pj-primary {
+  background: linear-gradient(120deg, #fbbf24, #d97706);
+  color: #171003;
+  border-color: #fbbf24;
+}
+
+.pj-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.pj-top strong {
+  color: #fbbf24;
+}
+
+.pj-heading {
+  margin: 40px 0;
+}
+
+.pj-heading small {
+  color: #fbbf24;
+  letter-spacing: 3px;
+  font-weight: 800;
+}
+
+.pj-heading h1 {
+  font-size: clamp(32px, 5vw, 60px);
+  color: #fbbf24;
+  margin: 15px 0;
+}
+
+.pj-page p {
+  color: #94a3b8;
+  line-height: 1.8;
+}
+
+.pj-panel {
+  min-width: 0;
+  padding: 25px;
+  margin-bottom: 25px;
+  background: #101b2c;
+  border: 1px solid #fbbf2430;
+  border-radius: 18px;
+}
+
+.pj-panel h2 {
+  margin-top: 0;
+  font-size: 23px;
+}
+
+.pj-formulas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.pj-formulas div {
+  padding: 20px 10px;
+  background: #08111f;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  text-align: center;
+  font-family: Consolas, monospace;
+  color: #fbbf24;
+  font-size: 18px;
+}
+
+.pj-tabs {
+  display: flex;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.pj-tabs button {
+  flex: 1;
+}
+
+.pj-missions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.pj-workspace {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr;
+  gap: 25px;
+  align-items: start;
+}
+
+.pj-scene {
+  display: block;
+  width: 100%;
+  border: 1px solid #334155;
+  border-radius: 12px;
+}
+
+.pj-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.pj-page label {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 25px 0 15px;
+  color: #cbd5e1;
+}
+
+.pj-page label strong {
+  color: #fbbf24;
+  white-space: nowrap;
+}
+
+.pj-page input[type="range"] {
+  width: 100%;
+  accent-color: #fbbf24;
+  cursor: pointer;
+}
+
+.pj-planets {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.pj-planets button {
+  padding: 15px 5px;
+}
+
+.pj-planets small {
+  display: block;
+  margin-top: 10px;
+  font-size: 11px;
+}
+
+.pj-results {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.pj-results > div {
+  padding: 22px;
+  background: #08111f;
+  border: 1px solid #334155;
+  border-radius: 12px;
+}
+
+.pj-results span,
+.pj-results small {
+  display: block;
+  color: #94a3b8;
+}
+
+.pj-results strong {
+  display: block;
+  color: #fbbf24;
+  font-size: 30px;
+  margin: 12px 0;
+}
+
+.pj-progress {
+  height: 10px;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #263449;
+}
+
+.pj-progress div {
+  height: 100%;
+  background: linear-gradient(90deg, #d97706, #fbbf24);
+  border-radius: 20px;
+}
+
+.pj-feedback {
+  margin: 20px 0;
+  padding: 18px;
+  background: #08111f;
+  border: 1px solid #fbbf2450;
+  border-radius: 10px;
+  color: #fde68a;
+}
+
+.pj-note {
+  font-size: 13px;
+}
+
+@media (max-width: 950px) {
+  .pj-workspace {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .pj-page {
+    padding: 20px 4%;
+  }
+
+  .pj-panel {
+    padding: 16px;
+  }
+
+  .pj-formulas,
+  .pj-results {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .pj-formulas div {
+    font-size: 13px;
+  }
+
+  .pj-results > div {
+    padding: 15px;
+  }
+
+  .pj-results strong {
+    font-size: 24px;
+  }
+}

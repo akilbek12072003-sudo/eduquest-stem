@@ -1,0 +1,441 @@
+
+.percent-page {
+  max-width: 1400px;
+  margin: auto;
+  padding: 35px 5% 70px;
+}
+
+.percent-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.percent-back,
+.percent-reset {
+  background: #172238;
+  color: #a5b4fc;
+  border: 1px solid #334155;
+  padding: 12px 20px;
+  border-radius: 10px;
+}
+
+.percent-xp {
+  color: #fbbf24;
+  background: #fbbf2415;
+  border: 1px solid #fbbf2430;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-weight: 800;
+}
+
+.percent-heading {
+  margin: 35px 0;
+}
+
+.percent-heading h1 {
+  font-size: clamp(28px, 4vw, 46px);
+  margin: 15px 0;
+}
+
+.percent-heading p {
+  color: #94a3b8;
+  line-height: 1.7;
+}
+
+.percent-label {
+  color: #34d399;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+
+.percent-theory,
+.percent-task,
+.percent-cart,
+.percent-progress {
+  background: #111b2e;
+  border: 1px solid #26334b;
+  border-radius: 18px;
+  padding: 25px;
+}
+
+.percent-theory h2,
+.percent-task h2,
+.percent-cart h2,
+.percent-progress h2 {
+  margin-top: 0;
+  font-size: 22px;
+}
+
+.percent-theory p {
+  color: #94a3b8;
+  line-height: 1.7;
+}
+
+.percent-theory strong {
+  color: #34d399;
+}
+
+.percent-formula {
+  padding: 18px;
+  margin: 12px 0;
+  border-radius: 10px;
+  background: #080e1c;
+  color: #a5b4fc;
+  font-weight: 700;
+  text-align: center;
+}
+
+.percent-mission {
+  background: #34d3990d;
+  border: 1px solid #34d39940;
+  border-radius: 16px;
+  padding: 24px;
+  margin: 25px 0;
+}
+
+.percent-mission span {
+  color: #34d399;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.percent-mission h2 {
+  font-size: 24px;
+}
+
+.percent-mission p {
+  color: #a5b4c9;
+}
+
+.percent-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.percent-stats > div {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 22px;
+  border: 1px solid #26334b;
+  border-radius: 16px;
+  background: #111b2e;
+}
+
+.percent-stats span {
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+.percent-stats strong {
+  color: #34d399;
+  font-size: clamp(20px, 2.5vw, 30px);
+}
+
+.percent-layout {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  align-items: start;
+  gap: 25px;
+}
+
+.percent-layout section > h2 {
+  font-size: 25px;
+  margin-top: 0;
+}
+
+.percent-products {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.percent-product {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 22px;
+  border-radius: 18px;
+  background: #111b2e;
+  border: 1px solid #26334b;
+  color: #f1f5f9;
+  transition: 0.25s;
+}
+
+.percent-product:hover {
+  border-color: #34d399;
+  transform: translateY(-4px);
+}
+
+.percent-product.percent-selected {
+  border-color: #818cf8;
+  box-shadow: 0 0 25px #6366f125;
+}
+
+.percent-product.percent-purchased {
+  border-color: #34d399;
+  background: #34d39909;
+}
+
+.percent-product-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.percent-product-icon {
+  font-size: 52px;
+}
+
+.percent-discount {
+  padding: 7px 10px;
+  background: #ef444420;
+  border-radius: 8px;
+  color: #fca5a5;
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.percent-product h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.percent-old-price {
+  color: #94a3b8;
+  text-decoration: line-through;
+  font-size: 14px;
+}
+
+.percent-new-price {
+  color: #34d399;
+  font-size: 27px;
+  font-weight: 800;
+  margin: 10px 0;
+}
+
+.percent-product-action {
+  padding: 12px;
+  border-radius: 9px;
+  background: #6366f115;
+  color: #a5b4fc;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.percent-purchased .percent-product-action {
+  background: #34d39915;
+  color: #34d399;
+}
+
+.percent-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.percent-task p,
+.percent-cart p {
+  color: #94a3b8;
+  line-height: 1.7;
+}
+
+.percent-chosen-icon {
+  font-size: 65px;
+  text-align: center;
+  background: #080e1c;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.percent-task label {
+  display: block;
+  font-weight: 700;
+  margin: 20px 0 10px;
+}
+
+.percent-task input {
+  width: 100%;
+  padding: 15px;
+  color: #f1f5f9;
+  background: #080e1c;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  font-size: 18px;
+  outline: none;
+}
+
+.percent-task input:focus {
+  border-color: #818cf8;
+}
+
+.percent-buy,
+.percent-hint-button {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  margin-top: 12px;
+  font-weight: 700;
+}
+
+.percent-buy {
+  border: none;
+  color: white;
+  background: linear-gradient(
+    120deg,
+    #059669,
+    #0d9488
+  );
+}
+
+.percent-buy:hover {
+  filter: brightness(1.15);
+}
+
+.percent-hint-button {
+  background: #fbbf2410;
+  border: 1px solid #fbbf2440;
+  color: #fbbf24;
+}
+
+.percent-hint {
+  padding: 15px;
+  margin-top: 15px;
+  background: #fbbf240a;
+  border-radius: 10px;
+  color: #fde68a;
+  line-height: 1.7;
+}
+
+.percent-attempts {
+  font-size: 12px;
+}
+
+.percent-feedback {
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 15px;
+  line-height: 1.7;
+}
+
+.percent-feedback.correct {
+  color: #86efac;
+  background: #22c55e15;
+  border: 1px solid #22c55e40;
+}
+
+.percent-feedback.wrong {
+  color: #fca5a5;
+  background: #ef444415;
+  border: 1px solid #ef444440;
+}
+
+.percent-cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid #26334b;
+  font-size: 14px;
+}
+
+.percent-cart-item strong {
+  color: #34d399;
+  white-space: nowrap;
+}
+
+.percent-cart-total {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 20px;
+  font-size: 18px;
+  color: #a5b4fc;
+}
+
+.percent-progress {
+  margin-top: 30px;
+}
+
+.percent-progress-track {
+  height: 14px;
+  background: #26334b;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 20px 0;
+}
+
+.percent-progress-track > div {
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    #6366f1,
+    #34d399
+  );
+  transition: width 0.4s;
+}
+
+.percent-victory {
+  text-align: center;
+  padding: 35px 15px;
+  margin: 20px 0;
+  background: #34d3990a;
+  border: 1px solid #34d39940;
+  border-radius: 16px;
+}
+
+.percent-victory > div {
+  font-size: 80px;
+}
+
+.percent-victory h2 {
+  color: #34d399;
+}
+
+.percent-victory strong {
+  color: #fbbf24;
+}
+
+@media (max-width: 1000px) {
+  .percent-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .percent-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .percent-product {
+    padding: 15px;
+  }
+
+  .percent-product-icon {
+    font-size: 36px;
+  }
+
+  .percent-product h3 {
+    font-size: 16px;
+  }
+
+  .percent-stats > div {
+    padding: 15px;
+  }
+
+  .percent-topbar {
+    flex-wrap: wrap;
+  }
+
+  .percent-discount {
+    font-size: 11px;
+  }
+}

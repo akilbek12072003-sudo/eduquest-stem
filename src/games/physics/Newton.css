@@ -1,0 +1,734 @@
+
+.nt-page {
+  max-width: 1450px;
+  margin: auto;
+  padding: 35px 5% 70px;
+  color: #f1f5f9;
+}
+
+.nt-page * {
+  box-sizing: border-box;
+}
+
+.nt-page .green {
+  color: #4ade80;
+}
+
+.nt-page .red {
+  color: #f87171;
+}
+
+.nt-page .blue {
+  color: #60a5fa;
+}
+
+.nt-page .purple {
+  color: #c084fc;
+}
+
+.nt-page .gold {
+  color: #fbbf24;
+}
+
+.nt-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.nt-secondary {
+  padding: 13px 20px;
+  background: #fbbf2410;
+  border: 1px solid #fbbf2440;
+  border-radius: 10px;
+  color: #fde68a;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.nt-secondary:hover:not(:disabled) {
+  background: #fbbf2425;
+  border-color: #fbbf24;
+}
+
+.nt-primary {
+  padding: 14px 22px;
+  background: linear-gradient(
+    120deg,
+    #fbbf24,
+    #d97706
+  );
+  border: 1px solid #fbbf24;
+  border-radius: 10px;
+  color: #171003;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.nt-primary:hover:not(:disabled) {
+  filter: brightness(1.15);
+  box-shadow: 0 0 20px #fbbf2430;
+}
+
+.nt-page button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.nt-xp {
+  padding: 13px 20px;
+  background: #fbbf2410;
+  border: 1px solid #fbbf2440;
+  border-radius: 10px;
+  color: #fbbf24;
+  font-weight: 800;
+}
+
+.nt-heading {
+  margin: 40px 0;
+}
+
+.nt-heading > span {
+  color: #fbbf24;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.nt-heading h1 {
+  margin: 15px 0;
+  font-size: clamp(35px, 5vw, 60px);
+  background: linear-gradient(
+    90deg,
+    #fbbf24,
+    #fde68a,
+    #f97316
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  width: fit-content;
+}
+
+.nt-heading p,
+.nt-panel p {
+  color: #94a3b8;
+  line-height: 1.7;
+}
+
+.nt-panel {
+  padding: 25px;
+  background: #101b2c;
+  border: 1px solid #fbbf2425;
+  border-radius: 18px;
+  min-width: 0;
+}
+
+.nt-panel h2 {
+  margin-top: 0;
+  font-size: 23px;
+}
+
+.nt-laws {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.nt-law {
+  padding: 24px;
+  background: #08111f;
+  border: 1px solid #334155;
+  border-top: 3px solid #fbbf24;
+  border-radius: 14px;
+}
+
+.nt-law-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nt-law-top span {
+  font-size: 36px;
+}
+
+.nt-law-top strong {
+  color: #fbbf24;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.nt-law h3 {
+  min-height: 48px;
+  line-height: 1.5;
+}
+
+.nt-formula {
+  padding: 18px 10px;
+  background: #fbbf2410;
+  border: 1px solid #fbbf2430;
+  border-radius: 10px;
+  color: #fbbf24;
+  font-family: Consolas, monospace;
+  font-size: clamp(16px, 2vw, 23px);
+  font-weight: 800;
+  text-align: center;
+}
+
+.nt-example {
+  padding: 14px;
+  margin-top: 20px;
+  background: #152033;
+  border-radius: 10px;
+  color: #cbd5e1;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.nt-modes {
+  display: flex;
+  gap: 15px;
+  margin: 30px 0;
+}
+
+.nt-modes button {
+  flex: 1;
+  padding: 18px;
+  background: #101b2c;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  color: #94a3b8;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.nt-modes button.active {
+  background: #fbbf2415;
+  border-color: #fbbf24;
+  color: #fbbf24;
+}
+
+.nt-mission {
+  margin-bottom: 25px;
+  background: linear-gradient(
+    120deg,
+    #30240e,
+    #101b2c
+  );
+  border-color: #fbbf2450;
+}
+
+.nt-mission-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.nt-mission-buttons button {
+  width: 44px;
+  height: 44px;
+  background: #08111f;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  color: #94a3b8;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.nt-mission-buttons button.active {
+  background: #fbbf24;
+  border-color: #fbbf24;
+  color: #171003;
+}
+
+.nt-mission-buttons button.completed:not(.active) {
+  color: #4ade80;
+  border-color: #4ade8060;
+  background: #4ade8010;
+}
+
+.nt-mission-title {
+  margin-bottom: 15px;
+  color: #fbbf24;
+  font-size: 12px;
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+
+.nt-hint {
+  padding: 16px;
+  margin-top: 15px;
+  background: #fbbf2410;
+  border: 1px solid #fbbf2440;
+  border-radius: 10px;
+  color: #fde68a;
+}
+
+.nt-workspace {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr;
+  gap: 25px;
+  align-items: start;
+}
+
+.nt-section-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.nt-section-top > span {
+  color: #4ade80;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.nt-scene {
+  background: #050a13;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.nt-scene-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.nt-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+  margin: 20px 0;
+  font-size: 12px;
+}
+
+.nt-simulation-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.nt-time-track {
+  height: 7px;
+  margin-top: 25px;
+  background: #263449;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.nt-time-track > div {
+  height: 100%;
+  background: #fbbf24;
+  border-radius: 20px;
+}
+
+.nt-time-label {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.nt-time-label strong {
+  color: #fbbf24;
+}
+
+.nt-state {
+  padding: 18px;
+  margin-top: 20px;
+  background: #60a5fa10;
+  border: 1px solid #60a5fa30;
+  border-radius: 10px;
+  color: #93c5fd;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.nt-control {
+  padding: 22px 0;
+  border-bottom: 1px solid #263449;
+}
+
+.nt-control-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.nt-control-label span {
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+.nt-control-label strong {
+  color: #fbbf24;
+  white-space: nowrap;
+  font-size: 19px;
+}
+
+.nt-control input[type="range"] {
+  display: block;
+  width: 100%;
+  height: 7px;
+  margin: 10px 0;
+  accent-color: #fbbf24;
+  cursor: pointer;
+}
+
+.nt-range-label {
+  display: flex;
+  justify-content: space-between;
+  color: #64748b;
+  font-size: 12px;
+  margin-top: 12px;
+}
+
+.nt-surfaces {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.nt-surfaces button {
+  padding: 15px 8px;
+  background: #08111f;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  color: #cbd5e1;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.nt-surfaces button.active {
+  border-color: #fbbf24;
+  background: #fbbf2410;
+  color: #fbbf24;
+}
+
+.nt-surfaces button span {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 26px;
+}
+
+.nt-surfaces button small {
+  display: block;
+  margin-top: 8px;
+  color: #94a3b8;
+}
+
+.nt-full {
+  width: 100%;
+}
+
+.nt-results,
+.nt-graph,
+.nt-third-law,
+.nt-check,
+.nt-progress-panel {
+  margin-top: 25px;
+}
+
+.nt-data-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.nt-data {
+  padding: 20px 15px;
+  background: #08111f;
+  border: 1px solid #263449;
+  border-radius: 12px;
+}
+
+.nt-data span {
+  display: block;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.nt-data small {
+  display: block;
+  margin-top: 12px;
+  color: #64748b;
+  font-family: Consolas, monospace;
+}
+
+.nt-data strong {
+  display: block;
+  margin: 10px 0;
+  font-size: clamp(22px, 2.5vw, 32px);
+  font-weight: 800;
+}
+
+.nt-calculation {
+  margin-top: 25px;
+  padding: 20px;
+  background: #08111f;
+  border: 1px solid #263449;
+  border-radius: 14px;
+}
+
+.nt-calculation-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.nt-calculation-grid > div {
+  padding: 20px;
+  background: #101b2c;
+  border: 1px solid #263449;
+  border-radius: 10px;
+}
+
+.nt-calculation-grid span {
+  display: block;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.nt-calculation-grid strong {
+  display: block;
+  margin: 15px 0;
+  color: #fbbf24;
+  font-family: Consolas, monospace;
+  font-size: 19px;
+}
+
+.nt-calculation-grid p {
+  margin-bottom: 0;
+  color: #e2e8f0;
+  font-size: 14px;
+}
+
+.nt-graph svg {
+  display: block;
+  width: 100%;
+  max-height: 420px;
+  margin-top: 20px;
+}
+
+.nt-third-scene {
+  border: 1px solid #334155;
+  border-radius: 12px;
+  background: #050a13;
+  overflow: hidden;
+}
+
+.nt-third-scene svg {
+  display: block;
+  width: 100%;
+  max-height: 320px;
+}
+
+.nt-third-formula {
+  margin-top: 20px;
+  padding: 22px;
+  text-align: center;
+  background: #fbbf2410;
+  border: 1px solid #fbbf2430;
+  border-radius: 12px;
+  color: #fbbf24;
+  font-size: 28px;
+  font-weight: 800;
+  font-family: Consolas, monospace;
+}
+
+.nt-feedback {
+  margin: 20px 0;
+  padding: 20px;
+  border-radius: 10px;
+  line-height: 1.7;
+}
+
+.nt-feedback.success {
+  background: #4ade8010;
+  border: 1px solid #4ade8050;
+  color: #86efac;
+}
+
+.nt-feedback.error {
+  background: #f8717110;
+  border: 1px solid #f8717150;
+  color: #fca5a5;
+}
+
+.nt-achievements {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin: 25px 0;
+}
+
+.nt-achievements > div {
+  padding: 22px;
+  background: #08111f;
+  border: 1px solid #263449;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.nt-achievements span {
+  display: block;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.nt-achievements strong {
+  display: block;
+  margin-top: 15px;
+  color: #fbbf24;
+  font-size: 34px;
+}
+
+.nt-progress {
+  height: 12px;
+  background: #263449;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.nt-progress > div {
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    #d97706,
+    #fbbf24,
+    #fde68a
+  );
+  border-radius: 20px;
+  transition: width 0.3s;
+}
+
+.nt-victory {
+  margin-top: 30px;
+  padding: 35px;
+  background: radial-gradient(
+    ellipse at center,
+    #854d0e40,
+    #08111f
+  );
+  border: 1px solid #fbbf2460;
+  border-radius: 18px;
+  text-align: center;
+}
+
+.nt-victory > div {
+  font-size: 85px;
+}
+
+.nt-victory h2 {
+  color: #fbbf24;
+}
+
+.nt-victory strong {
+  font-size: 30px;
+  color: #fde68a;
+}
+
+.nt-note {
+  margin-top: 25px;
+  padding: 20px;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  background: #08111f;
+  color: #94a3b8;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+@media (max-width: 1100px) {
+  .nt-workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .nt-data-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 800px) {
+  .nt-laws {
+    grid-template-columns: 1fr;
+  }
+
+  .nt-law h3 {
+    min-height: auto;
+  }
+
+  .nt-calculation-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .nt-page {
+    padding: 20px 4% 50px;
+  }
+
+  .nt-panel {
+    padding: 16px;
+  }
+
+  .nt-topbar {
+    flex-wrap: wrap;
+  }
+
+  .nt-modes {
+    flex-direction: column;
+  }
+
+  .nt-data-grid,
+  .nt-calculation-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .nt-achievements {
+    grid-template-columns: 1fr;
+  }
+
+  .nt-data {
+    padding: 15px;
+  }
+
+  .nt-calculation {
+    padding: 12px;
+  }
+
+  .nt-calculation-grid > div {
+    padding: 12px;
+  }
+
+  .nt-calculation-grid strong {
+    font-size: 15px;
+  }
+
+  .nt-simulation-buttons button {
+    flex: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nt-page * {
+    transition: none;
+  }
+}

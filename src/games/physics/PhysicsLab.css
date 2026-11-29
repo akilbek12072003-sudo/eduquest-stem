@@ -1,0 +1,267 @@
+
+.pl-page {
+  max-width: 1400px;
+  margin: auto;
+  padding: 35px 5% 70px;
+  color: #f1f5f9;
+}
+
+.pl-page * {
+  box-sizing: border-box;
+}
+
+.pl-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.pl-top strong {
+  color: #fbbf24;
+}
+
+.pl-heading {
+  margin: 40px 0;
+}
+
+.pl-heading small {
+  color: #fbbf24;
+  letter-spacing: 3px;
+  font-weight: 800;
+}
+
+.pl-heading h1 {
+  font-size: clamp(32px, 5vw, 60px);
+  color: #fbbf24;
+  margin: 15px 0;
+}
+
+.pl-page p {
+  color: #94a3b8;
+  line-height: 1.8;
+}
+
+.pl-panel {
+  min-width: 0;
+  padding: 25px;
+  margin-bottom: 25px;
+  background: #101b2c;
+  border: 1px solid #fbbf2435;
+  border-radius: 18px;
+}
+
+.pl-panel h2 {
+  margin-top: 0;
+}
+
+.pl-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 25px;
+  align-items: start;
+}
+
+.pl-page button {
+  padding: 13px 18px;
+  margin: 4px;
+  border: 1px solid #fbbf2450;
+  border-radius: 10px;
+  background: #08111f;
+  color: #fde68a;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pl-page button:hover {
+  border-color: #fbbf24;
+  box-shadow: 0 0 15px #fbbf2430;
+}
+
+.pl-page button.active,
+.pl-page button.pl-primary {
+  background: linear-gradient(120deg, #fbbf24, #d97706);
+  color: #171003;
+  border-color: #fbbf24;
+}
+
+.pl-formula {
+  padding: 20px;
+  margin: 15px 0;
+  background: #08111f;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  color: #fbbf24;
+  text-align: center;
+  font-family: Consolas, monospace;
+  font-size: clamp(15px, 2vw, 23px);
+  overflow-wrap: anywhere;
+}
+
+.pl-svg {
+  width: 100%;
+  display: block;
+  background: #050a13;
+  border: 1px solid #334155;
+  border-radius: 14px;
+}
+
+.pl-page label {
+  display: block;
+  margin: 25px 0 12px;
+  color: #fde68a;
+  font-weight: 700;
+}
+
+.pl-page input[type="range"] {
+  width: 100%;
+  accent-color: #fbbf24;
+}
+
+.pl-results {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.pl-results > div {
+  padding: 20px;
+  background: #08111f;
+  border: 1px solid #334155;
+  border-radius: 12px;
+}
+
+.pl-results span,
+.pl-results small {
+  display: block;
+  color: #94a3b8;
+}
+
+.pl-results strong {
+  display: block;
+  margin: 12px 0;
+  color: #fbbf24;
+  font-size: 30px;
+}
+
+.pl-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 20px;
+}
+
+.pl-answer {
+  padding: 15px;
+  max-width: 100%;
+  background: #08111f;
+  border: 1px solid #475569;
+  border-radius: 10px;
+  color: white;
+  font-size: 17px;
+  margin: 10px 5px 10px 0;
+}
+
+.pl-feedback {
+  margin: 20px 0;
+  padding: 15px;
+  background: #fbbf2410;
+  border: 1px solid #fbbf2440;
+  border-radius: 10px;
+  color: #fde68a !important;
+}
+
+.pl-feedback:empty {
+  display: none;
+}
+
+.pl-page progress {
+  width: 100%;
+  height: 14px;
+  accent-color: #fbbf24;
+}
+
+.pl-element {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #08111f;
+  border: 1px solid #fbbf2450;
+  border-radius: 15px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.pl-element strong {
+  font-size: 50px;
+  color: #fbbf24;
+}
+
+.pl-element small {
+  color: #94a3b8;
+}
+
+.pl-chamber {
+  position: relative;
+  overflow: hidden;
+  background: #050a13;
+  border: 3px solid #64748b;
+  border-top: 15px solid #94a3b8;
+  border-radius: 8px;
+  transition: height 0.3s;
+}
+
+.pl-particle {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  animation: pl-move infinite alternate ease-in-out;
+}
+
+@keyframes pl-move {
+  0% {
+    transform: translate(-8px, -10px);
+  }
+
+  100% {
+    transform: translate(10px, 12px);
+  }
+}
+
+.pl-note {
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .pl-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .pl-page {
+    padding: 20px 4%;
+  }
+
+  .pl-panel {
+    padding: 16px;
+  }
+
+  .pl-results > div {
+    padding: 12px;
+  }
+
+  .pl-results strong {
+    font-size: 23px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pl-particle {
+    animation: none;
+  }
+}
